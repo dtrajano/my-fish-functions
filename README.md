@@ -138,6 +138,22 @@ Comportamento:
 - consulta a API pública do ViaCEP
 - retorna logradouro, bairro, cidade, UF e complemento quando disponível
 
+### `gpsup`
+
+Faz `git push --set-upstream origin <branch atual>`.
+
+Uso:
+
+```fish
+gpsup
+```
+
+Comportamento:
+
+- valida se está dentro de um repositório Git
+- identifica a branch atual
+- envia a branch para `origin` e define o upstream
+
 ## Ajuda rápida
 
 Cada function aceita `--help`.
@@ -150,4 +166,5 @@ gerar_cnpj --help
 gerar_qrcode --help
 reduzir_video --help
 buscar_cep --help
+gpsup --help
 ```
