@@ -138,27 +138,6 @@ Comportamento:
 - consulta a API pública do ViaCEP
 - retorna logradouro, bairro, cidade, UF e complemento quando disponível
 
-### `abrir_mr`
-
-Abre a página para criar um merge request no GitLab ou pull request no GitHub.
-
-Uso:
-
-```fish
-abrir_mr
-```
-
-Exemplo de resultado:
-
-- abre a página de criação de PR no GitHub ou MR no GitLab no navegador padrão
-
-Comportamento:
-
-- detecta o remote `origin`
-- identifica a branch atual
-- abre a tela de criação no navegador
-- usa `open` no macOS ou `xdg-open` em outros sistemas quando disponível
-
 ## Ajuda rápida
 
 Cada function aceita `--help`.
@@ -171,5 +150,4 @@ gerar_cnpj --help
 gerar_qrcode --help
 reduzir_video --help
 buscar_cep --help
-abrir_mr --help
 ```
