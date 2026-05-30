@@ -5,7 +5,7 @@ function gerar_qrcode --description 'Gera um QR Code no terminal usando qrencode
     if set -q _flag_help
         echo 'uso: gerar_qrcode "texto"'
         echo 'gera um QR Code no terminal usando qrencode.'
-        echo 'se qrencode não estiver instalado, a função oferece instalar via brew.'
+        echo 'no primeiro uso, se qrencode não estiver instalado, a função tenta instalar via brew.'
         return 0
     end
 

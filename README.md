@@ -19,6 +19,12 @@ Opções:
 
 - `--raw`: imprime só os 11 dígitos, sem máscara
 
+Exemplo de resultado:
+
+```text
+123.456.789-09
+```
+
 ### `gerar_cnpj`
 
 Gera um CNPJ válido.
@@ -34,6 +40,12 @@ Opções:
 
 - `--raw`: imprime só os 14 dígitos, sem máscara
 
+Exemplo de resultado:
+
+```text
+12.345.678/0001-95
+```
+
 ### `gerar_qrcode`
 
 Gera um QR Code no terminal a partir de um texto.
@@ -44,12 +56,18 @@ Uso:
 gerar_qrcode "texto aqui"
 ```
 
+Exemplo de resultado:
+
+```text
+https://github.com/dtrajano/my-fish-functions
+```
+
 Dependências:
 
 - `qrencode`
 - `brew` para instalação automática, se necessário
 
-Requer `brew` instalado para conseguir instalar `qrencode` automaticamente caso ele não exista.
+No primeiro uso, se a dependência externa não estiver instalada, a function tenta instalar o pacote automaticamente com `brew`. Para isso, `brew` precisa estar disponível no sistema.
 
 Comportamento:
 
@@ -73,12 +91,18 @@ Opções:
 - `--output`: define o arquivo de saída
 - `--quality`: define o CRF usado pelo `libx264` - menor valor significa melhor qualidade
 
+Exemplo de resultado:
+
+```text
+video-reduced.mp4
+```
+
 Dependências:
 
 - `ffmpeg`
 - `brew` para instalação automática, se necessário
 
-Requer `brew` instalado para conseguir instalar `ffmpeg` automaticamente caso ele não exista.
+No primeiro uso, se a dependência externa não estiver instalada, a function tenta instalar o pacote automaticamente com `brew`. Para isso, `brew` precisa estar disponível no sistema.
 
 Comportamento:
 
@@ -96,6 +120,13 @@ buscar_cep 01310930
 buscar_cep 01310-930
 ```
 
+Exemplo de resultado:
+
+```text
+Avenida Paulista - Bela Vista - São Paulo/SP
+complemento: 2100
+```
+
 Dependências:
 
 - `curl`
@@ -106,6 +137,27 @@ Comportamento:
 - aceita CEP com ou sem máscara
 - consulta a API pública do ViaCEP
 - retorna logradouro, bairro, cidade, UF e complemento quando disponível
+
+### `abrir_mr`
+
+Abre a página para criar um merge request no GitLab ou pull request no GitHub.
+
+Uso:
+
+```fish
+abrir_mr
+```
+
+Exemplo de resultado:
+
+- abre a página de criação de PR no GitHub ou MR no GitLab no navegador padrão
+
+Comportamento:
+
+- detecta o remote `origin`
+- identifica a branch atual
+- abre a tela de criação no navegador
+- usa `open` no macOS ou `xdg-open` em outros sistemas quando disponível
 
 ## Ajuda rápida
 
@@ -119,4 +171,5 @@ gerar_cnpj --help
 gerar_qrcode --help
 reduzir_video --help
 buscar_cep --help
+abrir_mr --help
 ```

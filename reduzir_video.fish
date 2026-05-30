@@ -7,7 +7,7 @@ function reduzir_video --description 'Reduz o tamanho de um vídeo usando ffmpeg
         echo 'reduz o tamanho de um vídeo usando ffmpeg.'
         echo '  --output   define o arquivo de saída'
         echo '  --quality  define o CRF usado pelo libx264 (menor = melhor qualidade)'
-        echo 'se ffmpeg não estiver instalado, a função oferece instalar via brew.'
+        echo 'no primeiro uso, se ffmpeg não estiver instalado, a função tenta instalar via brew.'
         return 0
     end
 
